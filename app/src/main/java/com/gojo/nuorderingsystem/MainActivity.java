@@ -28,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
             String username = edtUsername.getText().toString().trim();
             String password = edtPassword.getText().toString();
 
-            if (username.equals("student") && password.equals("12345")) {
+            if (username.equals("Alyssa") && password.equals("123")) {
                 Toast.makeText(MainActivity.this, "Login Successful!", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(
                         MainActivity.this,

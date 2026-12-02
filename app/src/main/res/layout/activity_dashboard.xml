@@ -1,36 +1,283 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp">
-    <TextView
-        android:id="@+id/txtWelcome"
+    android:background="@color/nu_navy"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Welcome, student!"
-        android:textSize="24sp" />
+        android:orientation="vertical"
+        android:padding="20dp">
 
-    <CheckBox
-        android:id="@+id/checkBurger"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Burger - ₱65" />
-    <CheckBox
-        android:id="@+id/checkFries"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Fries - ₱45" />
-    <CheckBox
-        android:id="@+id/checkIcedTea"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Iced Tea - ₱35" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NU ORDERING SYSTEM"
+            android:textColor="@color/nu_gold"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15" />
 
-    <Button
-        android:id="@+id/btnShare"
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Welcome, student!"
+            android:textColor="@android:color/white"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Share Order" />
+        android:layout_height="4dp"
+        android:background="@color/nu_gold" />
+
+    <!-- Body -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/nu_background"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scrollbars="vertical"
+            android:fadeScrollbars="false"
+            android:scrollbarSize="6dp" >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/img"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:text="Choose your food"
+                    android:textColor="@color/nu_navy"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- Espresso -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardEspresso"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkEspresso"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="☕  Espresso  •  ₱50"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Americano -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardAmericano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkAmericano"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="☕  Americano  •  ₱120"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Caramel Latte -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardCaramelLatte"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkCaramelLatte"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="☕  Caramel Latte  •  ₱150"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Matcha -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardMatcha"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkMatcha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="🍵  Matcha  •  ₱180"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Hot Chocolate -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardHotChocolate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkHotChocolate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="☕  Hot Chocolate  •  ₱150"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Strawberry Latte -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardStrawberryLatte"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkStrawberryLatte"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="🍓  Strawberry Latte  •  ₱130"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Mocha -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardMocha"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    app:cardBackgroundColor="@android:color/white"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="3dp">
+
+                    <CheckBox
+                        android:id="@+id/checkMocha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:buttonTint="@color/nu_navy"
+                        android:clickable="false"
+                        android:padding="16dp"
+                        android:text="☕  Mocha  •  ₱125"
+                        android:textColor="@color/nu_text_dark"
+                        android:textSize="17sp" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Bottom bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total: ₱0.00"
+                android:textColor="@color/nu_navy"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnReset"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:text="Reset"
+                    android:textColor="@color/nu_navy"
+                    app:strokeColor="@color/nu_navy" />
+
+                <Button
+                    android:id="@+id/btnViewOrder"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="2"
+                    android:backgroundTint="@color/nu_navy"
+                    android:text="View Order"
+                    android:textColor="@android:color/white" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
 </LinearLayout>

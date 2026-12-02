@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="nu_navy">#0B1A4C</color>
+    <color name="nu_navy_light">#1F3A8A</color>
+    <color name="nu_gold">#F5B800</color>
+    <color name="nu_background">#F4F6FB</color>
+    <color name="nu_text_dark">#1B2340</color>
+    <color name="nu_text_muted">#6B7391</color>
 </resources>
